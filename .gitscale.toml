@@ -1,5 +1,5 @@
 [repos]
-"gsdemo-sharedlibs" = { url = "https://github.com/avkonst/gsdemo-sharedlibs.git", revision = "master", mode = "readonly" }
+"gsdemo-sharedlibs" = { url = "git@github.com:avkonst/gsdemo-sharedlibs.git", revision = "master", mode = "readonly" }
 
 [hooks]
 post_sync = "echo 'post-sync hook executed successfully'"
